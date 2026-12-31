@@ -1,5 +1,5 @@
 {
-  "version": 1,
-  "lien": "https://exemple.com/obito.apk",
-  "message": "Nouvelle mise à jour disponible"
+"version": "1",
+"lien": "https://exemple.com/obito.apk",
+"message": "Nouvelle mise à jour disponible"
 }
